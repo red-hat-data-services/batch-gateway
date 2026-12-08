@@ -10,21 +10,21 @@ require (
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.7
 	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.34
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.1
-	github.com/aws/smithy-go v1.28.11
+	github.com/aws/smithy-go v1.28.13
 	github.com/cenkalti/backoff/v5 v5.0.3
 	github.com/exaring/otelpgx v0.13.0
 	github.com/go-logr/logr v1.4.4
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/google/uuid v1.6.0
-	github.com/jackc/pgx/v5 v5.11.0
-	github.com/llm-d/llm-d-async/api v1.0.0
-	github.com/llm-d/llm-d-async/producer v1.0.0
-	github.com/llm-d/llm-d-async/producer-sql v0.0.0-20261103185107-3341c5455f9b
-	github.com/pashagolub/pgxmock/v5 v5.2.0
+	github.com/jackc/pgx/v5 v5.13.0
+	github.com/llm-d/llm-d-async/api v1.1.0
+	github.com/llm-d/llm-d-async/producer v1.1.0
+	github.com/llm-d/llm-d-async/producer-sql v1.1.0
+	github.com/pashagolub/pgxmock/v6 v6.0.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
 	github.com/quasilyte/go-ruleguard/dsl v0.3.23
-	github.com/redis/go-redis/v9 v9.23.0
+	github.com/redis/go-redis/v9 v9.24.1
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.47.0
