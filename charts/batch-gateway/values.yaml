@@ -548,7 +548,7 @@ processor:
     sendFairnessHeader: false
     # Metadata key under which the processor stores the job's tenant ID on
     # async inference requests, so llm-d-async quota gates can tell tenants
-    # apart (redis-quota; sql-quota is on llm-d-async main, not yet released).
+    # apart (redis-quota or sql-quota).
     # Use "userid" to match their default attribute. Must not be traceparent
     # or tracestate. Empty (default) omits it.
     tenantMetadataKey: ""
